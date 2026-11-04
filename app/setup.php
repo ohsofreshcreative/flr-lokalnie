@@ -14,12 +14,10 @@ use Illuminate\Support\Facades\Vite;
  * @return array
  */
 add_filter('block_editor_settings_all', function ($settings) {
-	// Wczytujemy CSS jako string (nie @import url()) — WP przepuszcza każdy
-	// wpis 'styles' przez PostCSS, żeby przeskalować selektory pod
-	// .editor-styles-wrapper, a @import w tym kontekście potrafi się cicho
-	// wykrzaczyć (tylko console.warn), zabijając cały blok stylów.
+	$style = Vite::asset('resources/css/editor.css');
+
 	$settings['styles'][] = [
-		'css' => Vite::content('resources/css/editor.css'),
+		'css' => "@import url('{$style}')",
 	];
 
 	return $settings;
@@ -27,27 +25,13 @@ add_filter('block_editor_settings_all', function ($settings) {
 
 /**
  * Inject styles into the classic (TinyMCE) editor.
+ *
+ * @return string
  */
 add_filter('mce_css', function ($mce_css) {
-	$editor_css = Vite::asset('resources/css/editor.css');
+	$style = Vite::asset('resources/css/editor.css');
 
-	return $mce_css ? "{$mce_css},{$editor_css}" : $editor_css;
-});
-
-/*--- ACF BLOCK EXPANDED EDITOR ---*/
-
-add_filter('acf/register_block_type_args', function ($block) {
-	if (! str_starts_with($block['name'] ?? '', 'acf/')) {
-		return $block;
-	}
-
-	$block['acf_block_version'] = 3;
-	$block['api_version'] = 3;
-	$block['expanded_editor_buttons'] = true;
-	$block['hide_fields_in_sidebar'] = true;
-	$block['auto_inline_editing'] = false;
-
-	return $block;
+	return $mce_css ? "{$mce_css},{$style}" : $style;
 });
 
 /**

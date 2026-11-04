@@ -436,10 +436,10 @@
 }
 
 .editor-styles-wrapper .acf-preview__swatch[data-bg="section-light"] { background: var(--bg-p-lighter); }
-.editor-styles-wrapper .acf-preview__swatch[data-bg="section-secondary"] { background: var(--color-secondary-lighter); }
-.editor-styles-wrapper .acf-preview__swatch[data-bg="section-brand"] { background: var(--color-background-brand); }
+.editor-styles-wrapper .acf-preview__swatch[data-bg="section-secondary"] { background: var(--bg-s-lighter); }
+.editor-styles-wrapper .acf-preview__swatch[data-bg="section-brand"] { background: var(--p-brand); }
 .editor-styles-wrapper .acf-preview__swatch[data-bg="section-gradient"] { background: var(--gradient); }
-.editor-styles-wrapper .acf-preview__swatch[data-bg="section-dark"] { background: var(--color-secondary); }
+.editor-styles-wrapper .acf-preview__swatch[data-bg="section-dark"] { background: var(--secondary); }
 
 /* Treść */
 
