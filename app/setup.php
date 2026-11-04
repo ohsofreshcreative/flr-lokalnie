@@ -25,6 +25,15 @@ add_filter('block_editor_settings_all', function ($settings) {
 	return $settings;
 });
 
+/**
+ * Inject styles into the classic (TinyMCE) editor.
+ */
+add_filter('mce_css', function ($mce_css) {
+	$editor_css = Vite::asset('resources/css/editor.css');
+
+	return $mce_css ? "{$mce_css},{$editor_css}" : $editor_css;
+});
+
 /*--- ACF BLOCK EXPANDED EDITOR ---*/
 
 add_filter('acf/register_block_type_args', function ($block) {

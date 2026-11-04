@@ -24,7 +24,7 @@ add_filter('woocommerce_product_single_add_to_cart_text', function () {
 /*--- CHANGE CHECKOUT TITLE ---*/
 
 add_filter('gettext', function ($translated_text, $text, $domain) {
-    if (is_checkout() && $domain === 'woocommerce' && $text === 'Billing details') {
+    if ($domain === 'woocommerce' && $text === 'Billing details' && function_exists('is_checkout') && \is_checkout()) {
         $translated_text = 'Zarejestruj się';
     }
     return $translated_text;
