@@ -4,7 +4,7 @@
     "src": "editor.deps.json"
   },
   "resources/css/app.css": {
-    "file": "assets/app-CRJJ2YCU.css",
+    "file": "assets/app-Bk1pfJKh.css",
     "src": "resources/css/app.css",
     "isEntry": true,
     "name": "app",
@@ -13,7 +13,7 @@
     ]
   },
   "resources/css/editor.css": {
-    "file": "assets/editor-C7-hMG3y.css",
+    "file": "assets/editor-CPymGPQe.css",
     "src": "resources/css/editor.css",
     "isEntry": true,
     "name": "editor",
