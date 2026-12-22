@@ -116,9 +116,9 @@ Dane: App\View\Composers\Product.
 					<div class="__group flex flex-col gap-4">
 						<p class="__label">{{ $group['title'] }}</p>
 						<div class="__logos flex flex-wrap gap-4">
-							@foreach ($group['logos'] as $logo)
+							@foreach ($group['logos'] as $partner_logo)
 							<div class="__logo flex h-20 w-36 items-center justify-center bg-white p-3">
-								<img class="size-full! object-contain" src="{{ $logo['url'] }}" alt="{{ $logo['alt'] }}" />
+								<img class="size-full! object-contain" src="{{ $partner_logo['url'] }}" alt="{{ $partner_logo['alt'] }}" />
 							</div>
 							@endforeach
 						</div>
