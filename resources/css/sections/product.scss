@@ -1,0 +1,74 @@
+/*--- Strona wydarzenia (woocommerce/single-product.blade.php) ---*/
+
+.s-product-banner {
+	.__bg::after {
+		content: '';
+		position: absolute;
+		inset: 0;
+		background: linear-gradient(0deg, var(--bg) 0%, color-mix(in srgb, var(--bg) 70%, transparent) 100%);
+	}
+
+	.__accent {
+		color: var(--p-400);
+	}
+
+	.__tile {
+		background-color: var(--p-darker);
+		border: 1px solid var(--p-500);
+	}
+}
+
+.s-product-banner,
+.s-product-description {
+	.__label,
+	.__points-header {
+		color: var(--p-400);
+	}
+
+	.__muted {
+		color: var(--p-200);
+	}
+}
+
+.s-product-description {
+	.__entry {
+		p + p {
+			margin-top: 1rem;
+		}
+
+		h1, h2, h3, h4, h5, h6 {
+			color: var(--p-400);
+			margin-bottom: 16px;
+		}
+
+		ul {
+			margin: 0 0 16px 12px;
+		}
+
+		ul li {
+			list-style: disc inside;
+		}
+	}
+
+	.__entry + .__entry {
+		margin-top: 1rem;
+	}
+
+	.__check {
+		background-color: var(--primary);
+		color: #fff;
+	}
+
+	.__partners {
+		border-top: 1px dashed var(--p-500);
+	}
+
+	.__card {
+		background-color: var(--p-darker);
+	}
+
+	.__info,
+	.__price {
+		border-top: 1px solid var(--p-500);
+	}
+}

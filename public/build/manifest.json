@@ -4,7 +4,7 @@
     "src": "editor.deps.json"
   },
   "resources/css/app.css": {
-    "file": "assets/app-Bk1pfJKh.css",
+    "file": "assets/app-B_9p1cUc.css",
     "src": "resources/css/app.css",
     "isEntry": true,
     "name": "app",
@@ -13,7 +13,7 @@
     ]
   },
   "resources/css/editor.css": {
-    "file": "assets/editor-CPymGPQe.css",
+    "file": "assets/editor-DbeeEERc.css",
     "src": "resources/css/editor.css",
     "isEntry": true,
     "name": "editor",
@@ -21,9 +21,17 @@
       "editor.css"
     ]
   },
+  "resources/images/date.svg": {
+    "file": "assets/date-Bq4l3JTv.svg",
+    "src": "resources/images/date.svg"
+  },
   "resources/images/ohsofresh.svg": {
     "file": "assets/ohsofresh-DBDLJZzV.svg",
     "src": "resources/images/ohsofresh.svg"
+  },
+  "resources/images/place.svg": {
+    "file": "assets/place-PZi-EEJd.svg",
+    "src": "resources/images/place.svg"
   },
   "resources/js/app.js": {
     "file": "assets/app-DWvfUpjO.js",

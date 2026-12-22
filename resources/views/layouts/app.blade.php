@@ -36,7 +36,13 @@
 
 		@yield('content')
 
-		@elseif (function_exists('is_woocommerce') && (is_product() || is_cart() || is_checkout()))
+		@elseif (function_exists('is_product') && is_product())
+
+		<main id="main" class="main -menu-mt">
+			@yield('content')
+		</main>
+
+		@elseif (function_exists('is_woocommerce') && (is_cart() || is_checkout()))
 
 <main id="main" class="main -spt c-main">
     @yield('content')

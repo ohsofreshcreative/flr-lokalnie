@@ -38,6 +38,14 @@ add_action('acf/init', function () {
                 'type' => 'accordion',
             ],
             [
+                'key' => 'field_event_subtitle',
+                'label' => 'Nadtytuł',
+                'name' => 'subtitle',
+                'type' => 'text',
+                'instructions' => 'Linia nad nazwą wydarzenia w nagłówku strony.',
+                'default_value' => 'FLR lokalnie',
+            ],
+            [
                 'key' => 'field_event_date',
                 'label' => 'Data wydarzenia',
                 'name' => 'event_date',
@@ -45,6 +53,13 @@ add_action('acf/init', function () {
                 'instructions' => 'Data pojawi się pod tytułem produktu.',
                 'display_format' => 'd F Y',
                 'return_format' => 'Ymd',
+            ],
+            [
+                'key' => 'field_event_time',
+                'label' => 'Dzień i godziny',
+                'name' => 'event_time',
+                'type' => 'text',
+                'instructions' => 'np. Piątek, 9:00-16:30',
             ],
             [
                 'key' => 'field_event_city',
@@ -87,6 +102,29 @@ add_action('acf/init', function () {
                 ],
             ],
             // === KONIEC: PRZYWRÓCONE POLE TEKSTOWE ===
+            [
+                'key' => 'field_includes_header',
+                'label' => 'Nagłówek listy',
+                'name' => 'includes_header',
+                'type' => 'text',
+                'default_value' => 'Udział w wydarzeniu obejmuje:',
+            ],
+            [
+                'key' => 'field_includes',
+                'label' => 'Co obejmuje udział',
+                'name' => 'includes',
+                'type' => 'repeater',
+                'layout' => 'table',
+                'button_label' => 'Dodaj punkt',
+                'sub_fields' => [
+                    [
+                        'key' => 'field_includes_text',
+                        'label' => 'Punkt',
+                        'name' => 'text',
+                        'type' => 'text',
+                    ],
+                ],
+            ],
 
             // AKORDEON 2: Program i Partnerzy
             [
